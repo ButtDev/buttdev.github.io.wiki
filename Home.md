@@ -67,9 +67,11 @@ m 설정의 고민이 필요
 ## 78
 * shuffle
 train : 적용
+
 test :  무관
 * droplast
 train : 선택 (마지막 배치의 크기가 작다면 drop)
+
 test : x (실제 테스트에서 버리면 안됨, 선택하지 않음)
 
 ### 79
