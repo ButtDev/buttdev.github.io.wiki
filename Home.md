@@ -125,3 +125,31 @@ torch 에서는 유사한 성능을 가지는 weight decay 를 사용 (SGD 에�
 테스트의 loss 가 줄지 않는 경우 epoch 를 조기종료하여 overfitting 을 막음
 
 model checkpoint 와 함께 사용해서  patience 를 줄일 수 있음
+
+## 105. CNN 🥇 
+이미지를 DNN 으로 푸는것은 적합하지 않다.
+
+신경망이 데이터의 공간적 구조를 인식하고, 이를 기반으로 특징을 학습할 수 있도록 설계 : 시각 데이터 처리에 탁월
+
+* Covolutional Layer : 특징 추출
+* Pooling Layer : 특징 추출
+* Fully Connected Layer : 분류기(Decision Making)
+
+## 106. 합성곱 층 🥇 
+입력에 필터(혹은 커널)를 적용하여 합성곱 연산을 수행 => 특징 맵 생성
+
+## 107. 합성곱 예제
+
+## 109. 패딩, CNN 의 입력과 출력의 크기를 동일하게 만들어 학습 횟수를 늘릴 수 있음
+
+## 110. stride 특징을 축소시키겠다는 의미 (하지만 보통 축소는 pulling layer 통해 달성)
+
+## 111. 특징 맵 크기 계산 🥇 
+(b, c, h, w) -> conv -> (b, c', h', w')
+
+내부적으로 생기는 채널의 갯수는 :  i.c * o.c
+
+예를 들어 (1, 3, 5, 5) 의 인풋 (1, 4, 3, 3)  의 아웃풋이 있을때 내부 채널은 3 * 4 = 12 개임
+
+![image](https://github.com/user-attachments/assets/b22f552f-3855-4850-9aeb-fa1760d8112e)
+
