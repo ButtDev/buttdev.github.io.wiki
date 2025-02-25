@@ -37,6 +37,8 @@ Welcome to the buttdev.github.io wiki!
 1. 은닉층에서의 사용 : 모델에 비선형성 부여(비선형 활성화 함수)
 2. 출력층에서의 사용 : 출력의 형태를 레이블에 맞게 변환
 
+## 교안에서는 ReLu 수준에서 사용
+
 # Day2
 ## 69.
 * 경사하강법 -> 최적화 도구
@@ -56,11 +58,19 @@ m 설정의 고민이 필요
 * 파라미터를 업데이트
 * 학습률 조정
 * 추가 옵션 지원
-* `목적 : GD 를 개선, 극소를 벗어날 수 있도록`
+* `목적 : GD (gradient decent) 를 개선, 극소를 벗어날 수 있도록`
 1. 모멘텀 추가 : 누적치를 사용하여 극소 탈출
 2. 적응형 학습률 : 기울기(미분값)에 따라 learning rate 을 조절
 
 우리는 ADAM 을 사용
+
+## 78
+* shuffle
+train : 적용
+test :  무관
+* droplast
+train : 선택 (마지막 배치의 크기가 작다면 drop)
+test : x (실제 테스트에서 버리면 안됨, 선택하지 않음)
 
 ### 79
 ### 80 실습
@@ -107,4 +117,9 @@ m 설정의 고민이 필요
 
 w 의 절대값으 크기를 제어하는 목적으로 사용(overfit, underfit 을 막음)
 
-torch 에서는 유사한 성능을 가지는 weight decay 를 사용
+torch 에서는 유사한 성능을 가지는 weight decay 를 사용 (SGD 에서는 거의 동일)
+
+## 103. early stopping
+테스트의 loss 가 줄지 않는 경우 epoch 를 조기종료하여 overfitting 을 막음
+
+model checkpoint 와 함께 사용해서  patience 를 줄일 수 있음
