@@ -163,3 +163,25 @@ model checkpoint 와 함께 사용해서  patience 를 줄일 수 있음
 ## 115 풀링 층 예시
 
 3x3 을 연속으로 쓰는게, 5x5 를 쓰는것과 비교하여 결과는 비슷하나 연산량이 줄어 들어 선호함
+
+## 117
+Feature Extractor ->  의사결정
+
+C R P C R P -> L R L
+
+Conv Relu Pooling Linear
+
+## 113. conv2d
+
+주요 param
+
+## 116 maxPool2d
+
+kernel 2 stride 2 를 사용하면 width, height 를 절반으로 줄여 면적은 1/4 로 줄어듦
+
+pool 에서 padding 의 목적은 출력의 크기를 맞추기 위함 (잘 쓰지 않음)
+
+## 시험 팁 💯 
+05-010 의 param 확인하여 갯수가 동일해야 함
+
+05-001, 05-002 다시 해 볼 것
