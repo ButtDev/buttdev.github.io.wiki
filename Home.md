@@ -238,6 +238,5 @@ embedding : 단어를 표현하는 숫자의 조합
 이전 결과를 다음에 사용할 경우 RNN 으로 구성한다.
 
 * rnn 은 순전파(feed forward) 외 feed back 도 한다.
-![image](https://github.com/user-attachments/assets/ebc61878-39b0-45e5-ba40-2840f08728f0)
-
+![image](https://github.com/user-attachments/assets/348056af-4c27-4316-84e1-37a6450a8881)
 
