@@ -213,5 +213,17 @@ VAE 사용을 통해 큰 이미지 생성 가능 => Stable diffusion
 3. 패딩
 ![image](https://github.com/user-attachments/assets/6a7b792d-d924-47a5-a733-14ca84fd591a)
 
+## 165. tokenizer
 
+## 166. embedding 🥇🥇
+
+벡터화 :  (batch, sec, feature) 전달시 feature 를 벡터화해서 의미 있는 정보를 전달해보자.
+
+a whole new world (1, 2, 3, 4) : 2, 4 어느 정도 big, world 등의 문맥적인 유사성이 있으니 묶어보자는 시도.
+
+토큰을 벡터화를 해볼건데, 원핫(?) 인코딩이 의미가 없더라, 무식한 방법인 (뭔지 모르겠지만) 학습을 시키면 의미 있는 관계를 형성해 줄 것이다.
+
+정수 < embed < one-hot
+
+공통 의미를 추출한다기 보다는 부여한다고 보는게 맞는 듯 하다.
 
