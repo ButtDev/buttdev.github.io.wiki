@@ -240,3 +240,13 @@ embedding : 단어를 표현하는 숫자의 조합
 * rnn 은 순전파(feed forward) 외 feed back 도 한다.
 ![image](https://github.com/user-attachments/assets/348056af-4c27-4316-84e1-37a6450a8881)
 
+## 176. Vanilla RNN
+
+tanh 는 기울기 소실과 폭발을 모두 완화
+
+## 177. vanilla rnn 은 최근에 많이 사용되지 않음
+
+## 178. LSTM 🥇
+vanilla rnn 의 소실과 폭발(장기 의존성) 에 대한 해소법
+
+오래 혹은 짧게 기억 할 정보를 조절
