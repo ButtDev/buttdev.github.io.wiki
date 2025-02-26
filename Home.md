@@ -153,3 +153,13 @@ model checkpoint 와 함께 사용해서  patience 를 줄일 수 있음
 
 ![image](https://github.com/user-attachments/assets/b22f552f-3855-4850-9aeb-fa1760d8112e)
 
+# Day3
+
+## 114. 풀링 층 🥇 
+* overfitting 을 줄이는 방법으로 stride 를 주거나,  활성화 함수 를 씀(선호)
+
+* pooling 층 : CNN 의 w,h 를 줄여 계산 복잡도를 줄이고, 과적합 방지한다.
+
+## 115 풀링 층 예시
+
+3x3 을 연속으로 쓰는게, 5x5 를 쓰는것과 비교하여 결과는 비슷하나 연산량이 줄어 들어 선호함
