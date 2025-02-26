@@ -210,8 +210,12 @@ VAE 사용을 통해 큰 이미지 생성 가능 => Stable diffusion
 * RNN +  Transformer : text 데이터는 task 별 증강
 1. 토큰화
 2. 정수화
-3. 패딩
+3. 데이터 증강(패딩)
 ![image](https://github.com/user-attachments/assets/6a7b792d-d924-47a5-a733-14ca84fd591a)
+
+## 162. 한국어는 학습이 어렵다.
+
+## 164. 형태소 분석도 현재로선 효율적이지 않다.
 
 ## 165. tokenizer
 
@@ -226,4 +230,14 @@ a whole new world (1, 2, 3, 4) : 2, 4 어느 정도 big, world 등의 문맥적�
 정수 < embed < one-hot
 
 공통 의미를 추출한다기 보다는 부여한다고 보는게 맞는 듯 하다.
+
+embedding : 단어를 표현하는 숫자의 조합
+
+## 174. RNN 순환신경망
+
+이전 결과를 다음에 사용할 경우 RNN 으로 구성한다.
+
+* rnn 은 순전파(feed forward) 외 feed back 도 한다.
+![image](https://github.com/user-attachments/assets/ebc61878-39b0-45e5-ba40-2840f08728f0)
+
 
