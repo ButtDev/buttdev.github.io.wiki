@@ -200,3 +200,18 @@ embed, upscaler, 이상탐지
 큰 이미지를 못만들었지만, 지금은 가능
 
 VAE 사용을 통해 큰 이미지 생성 가능 => Stable diffusion
+
+# 순차적 데이터 : 현재를 이해하기 위해 과거 또는 미래 데이터가 필요(영향)
+
+## 161. 테스트 데이터 전처리
+
+* DNN 증강 x
+* CNN 증강 o
+* RNN +  Transformer : text 데이터는 task 별 증강
+1. 토큰화
+2. 정수화
+3. 패딩
+![image](https://github.com/user-attachments/assets/6a7b792d-d924-47a5-a733-14ca84fd591a)
+
+
+
