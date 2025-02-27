@@ -308,3 +308,11 @@ rnn 과 달리 정보를 순차적으로 처리하지 않기 때문에, 순서 �
 ![image](https://github.com/user-attachments/assets/cd2ef980-eb93-405a-8258-6d474492a072)
 
 ## 198. Multi-Head-Attention, 표현력 증가, 비용도 증가
+
+## 202. Position-wise Feed-Forward Network
+
+## 204. 관계만 있는 attention 에 순서를 제공(Positional Encoding)
+
+## 211. GPT (Generative Pre-trained Transformer) 장점
+
+In-Context Learning : attention 비용이 지수적으로 커진다.(단점)
