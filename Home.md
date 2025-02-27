@@ -306,3 +306,5 @@ rnn 과 달리 정보를 순차적으로 처리하지 않기 때문에, 순서 �
 ## 201. Transformer 구조
 
 ![image](https://github.com/user-attachments/assets/cd2ef980-eb93-405a-8258-6d474492a072)
+
+## 198. Multi-Head-Attention, 표현력 증가, 비용도 증가
