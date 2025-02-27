@@ -298,3 +298,11 @@ encoder -> context -> decoder 구조에서, bottleneck 을 제거하고, encoder
 * query : decoder 의 출력 (출력과 유사한 녀석이 누구인지 query)
 * key : encoder 의 출력 (원본, 유사성 비교시)
 * value : encoder 의 출력 (원본, 데이터 가공시)
+
+## 200. Transformer
+
+rnn 과 달리 정보를 순차적으로 처리하지 않기 때문에, 순서 정보 제공을 위해 Positional Encoding 사용
+
+## 201. Transformer 구조
+
+![image](https://github.com/user-attachments/assets/cd2ef980-eb93-405a-8258-6d474492a072)
