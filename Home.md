@@ -316,3 +316,13 @@ rnn 과 달리 정보를 순차적으로 처리하지 않기 때문에, 순서 �
 ## 211. GPT (Generative Pre-trained Transformer) 장점
 
 In-Context Learning : attention 비용이 지수적으로 커진다.(단점)
+
+## 221. LangChain 🥇 
+
+## 226. LCEL(LangChain Expression Language) 🥇 
+
+* Runnable 프로토콜 : runnable interface 구현
+
+## 240. LangChain, temperature 🥇 
+
+## 241. 243. 출력 파서 🥇 
