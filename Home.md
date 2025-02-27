@@ -250,3 +250,51 @@ tanh 는 기울기 소실과 폭발을 모두 완화
 vanilla rnn 의 소실과 폭발(장기 의존성) 에 대한 해소법
 
 오래 혹은 짧게 기억 할 정보를 조절
+
+# Day 4
+
+## 179.
+
+LSTM 은 망각기 입력기 임시출력을 사용하여 기억할 정보를 조절
+
+연산량이 많아 속도가 느리다 (현재의 hw 성능기준으로는 허용이 가능한 수준)
+
+성능은 뛰어나다
+
+## 180. RNN 에서의 역전파는?
+
+rnn 에서는 시간 방향으로도 가야 한다 (BackPropagation Through Time)
+
+## 181. rnn 은 시간이 특징
+
+양방향 구조가 의미가 있다.
+
+단층도 가능
+
+## 182.
+
+1. seq=1, cnn 구조 (rnn X)
+
+2. one(dummy 가 추가로 들어갈 수 있음) to many, rnn
+* 연상되는 단어, 이미지 캡션
+
+3. many to one(many 가 될 수 있으나 선택하지 않는 다는 의미), rnn
+* 감정분류 / 회귀
+
+4. many to many (async)
+* 기계번역, QA, Text
+* 자기 회귀, Auto regressive
+
+5. many to many (sync), tagging
+
+* 3, 4, 5 는 Transformer 가 더 잘함
+
+## 188. Transformer
+
+encoder -> context -> decoder 구조에서, bottleneck 을 제거하고, encoder 이전의 원본값을 참조(Attention)
+
+## 194. s2s + attention
+
+* query : decoder 의 출력 (출력과 유사한 녀석이 누구인지 query)
+* key : encoder 의 출력 (원본, 유사성 비교시)
+* value : encoder 의 출력 (원본, 데이터 가공시)
