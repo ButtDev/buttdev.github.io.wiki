@@ -323,6 +323,26 @@ In-Context Learning : attention 비용이 지수적으로 커진다.(단점)
 
 * Runnable 프로토콜 : runnable interface 구현
 
-## 240. LangChain, temperature 🥇 
+## 239.
+
+* 제로샷 : 답없이 질문 답 형태의 포멧을 제공해서 답변 형식 유도
+* 원샷 : 질답이 하나 있는 형태
+* 퓨샷 : 예시를 여러개 주어 유도
+
+## 240. LangChain, temperature 🥇
+
+temperature 가 1 이면 예측값 그대로
+0 에 가까우면 변동성 줄어듦
+1 보다 크면 변동성이 커져 예측하지 않은 값을 줄 확률이 증가
 
 ## 241. 243. 출력 파서 🥇 
+
+llm pipeline 에 AIMessage 형태로 전달
+
+# Day5
+
+## 252. RAG (Retrieval-Augmented Generation)
+
+정보 검색을 통해 incontext 를 증가 시켜, 예측을 효율화 한다.
+
+## 266. RAG - Vector Store 🥇 
