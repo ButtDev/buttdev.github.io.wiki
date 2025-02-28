@@ -345,4 +345,9 @@ llm pipeline 에 AIMessage 형태로 전달
 
 정보 검색을 통해 incontext 를 증가 시켜, 예측을 효율화 한다.
 
-## 266. RAG - Vector Store 🥇 
+## 266. RAG - Vector Store 🥇
+
+## 281. RAG - Agent
+
+* rag 는 query 와 llm 사이에 저장소가 있고, 저장소 검색을 전제로 함
+* agent 는 query 이후에 agent 가 있어서, 저장소를 포함한 다양한 도구를 사용할 수 있음
