@@ -351,3 +351,25 @@ llm pipeline 에 AIMessage 형태로 전달
 
 * rag 는 query 와 llm 사이에 저장소가 있고, 저장소 검색을 전제로 함
 * agent 는 query 이후에 agent 가 있어서, 저장소를 포함한 다양한 도구를 사용할 수 있음
+
+## Agent 실습
+
+## 294. RAG 평가 : Faithfulness - 주어진 문맥(context) 에 기반한 답변인가?
+
+## 298. RAG 평가 : Response Relevancy - 충실한 답변을 하고 있는가?
+
+## 301. RAG 평가 : Context Recall - ?
+
+## 304. RAG 평가 : Precision - 덜 틀리는가? 유사도 계산이 올바로 되었는가? (임베딩, 유사도)
+
+## 311. Fine-Tuning : 지식 증류
+
+## 312. PEFT : llm 을 작은 크기의 추가 매개변수를 사용하여 효율적으로 튜닝
+
+## 314. PEFT
+
+변수를 학습시키는 경우 원본 모델의 특성이 소실 될 수 있다.
+
+원본이 있는 경우 다음과 같은 해결책이 있다.
+1. 원본 데이터 분포 손실
+2. 원본 데이터 일부 남긴다?
